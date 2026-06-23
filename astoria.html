@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Astoria Zenica</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f1eb;
+    color:#333;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1552566626-52f8b828add9');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    max-width:800px;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:75px;
+    margin-bottom:20px;
+    letter-spacing:3px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:30px;
+    line-height:1.6;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#8c6239;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#6f4d2d;
+}
+
+.about{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.about h2{
+    font-size:42px;
+    color:#8c6239;
+    margin-bottom:20px;
+}
+
+.about p{
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.features{
+    padding:60px 10%;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card h3{
+    color:#8c6239;
+    margin-bottom:15px;
+}
+
+.stats{
+    background:#8c6239;
+    color:white;
+    padding:70px 10%;
+    display:flex;
+    justify-content:center;
+    gap:80px;
+    flex-wrap:wrap;
+    text-align:center;
+}
+
+.stats h2{
+    font-size:50px;
+}
+
+.menu-preview{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.menu-preview h2{
+    color:#8c6239;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.menu-items{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.item{
+    background:white;
+    width:280px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.item h3{
+    color:#8c6239;
+    margin-bottom:10px;
+}
+
+.contact{
+    padding:80px 10%;
+    text-align:center;
+    background:white;
+}
+
+.contact h2{
+    color:#8c6239;
+    margin-bottom:20px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.stats{
+    gap:40px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>ASTORIA</h1>
+        <p>
+            Prepoznatljivo mjesto u Zenici gdje se vrhunska gastronomija,
+            elegantan ambijent i profesionalna usluga spajaju u jedinstveno iskustvo.
+        </p>
+        <a href="#" class="btn">Rezerviši Sto</a>
+    </div>
+</section>
+
+<section class="about">
+    <h2>O Nama</h2>
+    <p>
+        Astoria je jedno od omiljenih mjesta za uživanje u kvalitetnoj hrani,
+        toploj atmosferi i druženju sa porodicom i prijateljima. Naš meni
+        objedinjuje pažljivo odabrane specijalitete, moderne kulinarske ideje
+        i vrhunsku uslugu koja svakom gostu pruža poseban doživljaj.
+    </p>
+</section>
+
+<section class="features">
+
+    <div class="card">
+        <h3>🥩 Specijaliteti Kuće</h3>
+        <p>Pažljivo pripremljena jela od najkvalitetnijih sastojaka.</p>
+    </div>
+
+    <div class="card">
+        <h3>☕ Kafa & Piće</h3>
+        <p>Veliki izbor toplih napitaka, koktela i osvježavajućih pića.</p>
+    </div>
+
+    <div class="card">
+        <h3>🎉 Proslave</h3>
+        <p>Idealno mjesto za rođendane, poslovne ručkove i posebne događaje.</p>
+    </div>
+
+</section>
+
+<section class="stats">
+
+    <div>
+        <h2>10+</h2>
+        <p>Godina tradicije</p>
+    </div>
+
+    <div>
+        <h2>8000+</h2>
+        <p>Zadovoljnih gostiju</p>
+    </div>
+
+    <div>
+        <h2>365</h2>
+        <p>Dana gostoprimstva</p>
+    </div>
+
+</section>
+
+<section class="menu-preview">
+
+    <h2>Izdvojeno Iz Ponude</h2>
+
+    <div class="menu-items">
+
+        <div class="item">
+            <h3>Roštiljska Jela</h3>
+            <p>Ukusni specijaliteti sa roštilja pripremljeni po domaćoj recepturi.</p>
+        </div>
+
+        <div class="item">
+            <h3>Pizza & Pasta</h3>
+            <p>Popularna jela inspirisana italijanskom kuhinjom.</p>
+        </div>
+
+        <div class="item">
+            <h3>Deserti</h3>
+            <p>Neodoljivi kolači i slastice za savršen završetak obroka.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact">
+
+    <h2>Posjetite Astoriu</h2>
+
+    <p><strong>Lokacija:</strong> Zenica, Bosna i Hercegovina</p>
+    <br>
+
+    <p><strong>Radno vrijeme:</strong> Pon - Ned | 08:00 - 23:00</p>
+    <br>
+
+    <p><strong>Telefon:</strong> +387 XX XXX XXX</p>
+
+</section>
+
+<footer>
+    © 2026 Astoria Zenica | Dobrodošli
+</footer>
+
+</body>
+</html>
